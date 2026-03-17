@@ -1,0 +1,135 @@
+{
+  "auth": {
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout",
+    "username": "Username",
+    "email": "Email",
+    "password": "Password",
+    "forgot_password": "Forgot Password?",
+    "forgot_desc": "Enter your email address and we'll send you a reset link.",
+    "send_reset": "Send Reset Link",
+    "reset_sent": "Reset link sent! Check your email.",
+    "account_created": "Account Created!",
+    "redirecting_login": "Redirecting to login..."
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "aptitude": "Aptitude Test",
+    "recommendations": "Careers",
+    "chatbot": "Chatbot",
+    "feedback": "Feedback"
+  },
+  "dashboard": {
+    "welcome": "Welcome",
+    "profile": "Profile",
+    "aptitude_status": "Aptitude Test",
+    "test_completed": "Test Completed",
+    "test_not_taken": "You haven't taken the aptitude test yet.",
+    "take_test": "Take Test",
+    "quick_links": "Quick Links",
+    "aptitude_scores": "Aptitude Score Breakdown",
+    "top_careers": "Top Career Recommendations",
+    "view_all_recommendations": "View All Recommendations"
+  },
+  "register": {
+    "personal_details": "Personal Details",
+    "academic_marks": "Academic Marks",
+    "interests_skills": "Interests & Skills",
+    "full_name": "Full Name",
+    "phone": "Phone Number",
+    "dob": "Date of Birth",
+    "gender": "Gender",
+    "address": "Address",
+    "tenth_marks": "10th Grade Marks",
+    "twelfth_marks": "12th Grade Marks",
+    "stream": "Stream",
+    "interests": "Interests",
+    "skills": "Skills",
+    "extracurricular": "Extracurricular Activities"
+  },
+  "aptitude": {
+    "question": "Question",
+    "logical": "Logical",
+    "numerical": "Numerical",
+    "analytical": "Analytical",
+    "interest": "Interest",
+    "overall": "Overall",
+    "test_complete": "Test Completed!",
+    "submit": "Submit Test",
+    "redirecting": "Redirecting to recommendations in"
+  },
+  "recommendations": {
+    "title": "Career Recommendations",
+    "subtitle": "AI-powered career suggestions based on your profile",
+    "no_results": "No Recommendations Yet",
+    "take_test_first": "Complete the aptitude test to get career recommendations.",
+    "view_roadmap": "View Roadmap"
+  },
+  "roadmap": {
+    "no_data": "No roadmap data found.",
+    "subtitle": "Your personalized career roadmap",
+    "steps": "Steps",
+    "courses": "Recommended Courses",
+    "books": "Recommended Books",
+    "skills_required": "Skills Required"
+  },
+  "chatbot": {
+    "title": "Career Counsellor",
+    "start_prompt": "Ask me anything about your career!",
+    "placeholder": "Type your message...",
+    "send": "Send"
+  },
+  "feedback": {
+    "title": "Share Your Feedback",
+    "rating": "Overall Rating",
+    "rating_required": "Please provide a rating.",
+    "is_useful": "Was PATHMATRIX useful?",
+    "rec_helpful": "Were career recommendations helpful?",
+    "suggestions": "Suggestions",
+    "suggestions_placeholder": "Share your suggestions or comments...",
+    "submit": "Submit Feedback",
+    "thank_you": "Thank You!",
+    "submitted_msg": "Your feedback has been submitted successfully."
+  },
+  "admin": {
+    "title": "Admin Panel",
+    "students": "Students",
+    "analytics": "Analytics",
+    "search_placeholder": "Search by name or email...",
+    "joined": "Joined",
+    "test_status": "Test Status",
+    "completed": "Completed",
+    "pending": "Pending",
+    "confirm_delete": "Are you sure you want to delete this student?",
+    "no_students": "No students found.",
+    "no_feedback": "No feedback yet.",
+    "total_users": "Total Students",
+    "total_tests": "Tests Taken",
+    "top_careers": "Top Recommended Careers",
+    "recommendations_count": "Count",
+    "aptitude_scores": "Aptitude Scores",
+    "date": "Date"
+  },
+  "theme": {
+    "dark": "Dark Mode",
+    "light": "Light Mode"
+  },
+  "common": {
+    "loading": "Loading...",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "select": "Select",
+    "yes": "Yes",
+    "no": "No",
+    "student": "Student",
+    "search": "Search",
+    "delete": "Delete",
+    "actions": "Actions"
+  },
+  "error": {
+    "login_failed": "Login failed. Please check your credentials.",
+    "generic": "Something went wrong. Please try again."
+  }
+}

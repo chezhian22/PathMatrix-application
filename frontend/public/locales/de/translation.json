@@ -1,0 +1,135 @@
+{
+  "auth": {
+    "login": "Anmelden",
+    "register": "Registrieren",
+    "logout": "Abmelden",
+    "username": "Benutzername",
+    "email": "E-Mail",
+    "password": "Passwort",
+    "forgot_password": "Passwort vergessen?",
+    "forgot_desc": "Geben Sie Ihre E-Mail-Adresse ein.",
+    "send_reset": "Reset-Link senden",
+    "reset_sent": "Reset-Link gesendet!",
+    "account_created": "Konto erstellt!",
+    "redirecting_login": "Weiterleitung zur Anmeldung..."
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "aptitude": "Eignungstest",
+    "recommendations": "Karrieren",
+    "chatbot": "Chatbot",
+    "feedback": "Feedback"
+  },
+  "dashboard": {
+    "welcome": "Willkommen",
+    "profile": "Profil",
+    "aptitude_status": "Eignungstest",
+    "test_completed": "Test abgeschlossen",
+    "test_not_taken": "Sie haben den Eignungstest noch nicht gemacht.",
+    "take_test": "Test machen",
+    "quick_links": "Schnellzugriff",
+    "aptitude_scores": "Eignungspunktzahl-Übersicht",
+    "top_careers": "Top-Karriereempfehlungen",
+    "view_all_recommendations": "Alle Empfehlungen anzeigen"
+  },
+  "register": {
+    "personal_details": "Persönliche Daten",
+    "academic_marks": "Schulnoten",
+    "interests_skills": "Interessen & Fähigkeiten",
+    "full_name": "Vollständiger Name",
+    "phone": "Telefonnummer",
+    "dob": "Geburtsdatum",
+    "gender": "Geschlecht",
+    "address": "Adresse",
+    "tenth_marks": "10. Klasse Noten",
+    "twelfth_marks": "12. Klasse Noten",
+    "stream": "Fachrichtung",
+    "interests": "Interessen",
+    "skills": "Fähigkeiten",
+    "extracurricular": "Außerschulische Aktivitäten"
+  },
+  "aptitude": {
+    "question": "Frage",
+    "logical": "Logisch",
+    "numerical": "Numerisch",
+    "analytical": "Analytisch",
+    "interest": "Interesse",
+    "overall": "Gesamt",
+    "test_complete": "Test abgeschlossen!",
+    "submit": "Test einreichen",
+    "redirecting": "Weiterleitung zu Empfehlungen in"
+  },
+  "recommendations": {
+    "title": "Karriereempfehlungen",
+    "subtitle": "KI-basierte Karrierevorschläge basierend auf Ihrem Profil",
+    "no_results": "Noch keine Empfehlungen",
+    "take_test_first": "Machen Sie den Eignungstest für Karriereempfehlungen.",
+    "view_roadmap": "Roadmap anzeigen"
+  },
+  "roadmap": {
+    "no_data": "Keine Roadmap-Daten gefunden.",
+    "subtitle": "Ihre personalisierte Karriere-Roadmap",
+    "steps": "Schritte",
+    "courses": "Empfohlene Kurse",
+    "books": "Empfohlene Bücher",
+    "skills_required": "Erforderliche Fähigkeiten"
+  },
+  "chatbot": {
+    "title": "Karriereberater",
+    "start_prompt": "Fragen Sie mich alles über Ihre Karriere!",
+    "placeholder": "Nachricht eingeben...",
+    "send": "Senden"
+  },
+  "feedback": {
+    "title": "Feedback teilen",
+    "rating": "Gesamtbewertung",
+    "rating_required": "Bitte geben Sie eine Bewertung ab.",
+    "is_useful": "War PATHMATRIX nützlich?",
+    "rec_helpful": "Waren die Karriereempfehlungen hilfreich?",
+    "suggestions": "Vorschläge",
+    "suggestions_placeholder": "Teilen Sie Ihre Vorschläge oder Kommentare...",
+    "submit": "Feedback einreichen",
+    "thank_you": "Danke!",
+    "submitted_msg": "Ihr Feedback wurde erfolgreich eingereicht."
+  },
+  "admin": {
+    "title": "Admin-Panel",
+    "students": "Studenten",
+    "analytics": "Analysen",
+    "search_placeholder": "Nach Name oder E-Mail suchen...",
+    "joined": "Beigetreten",
+    "test_status": "Teststatus",
+    "completed": "Abgeschlossen",
+    "pending": "Ausstehend",
+    "confirm_delete": "Möchten Sie diesen Studenten wirklich löschen?",
+    "no_students": "Keine Studenten gefunden.",
+    "no_feedback": "Noch kein Feedback.",
+    "total_users": "Gesamtstudenten",
+    "total_tests": "Abgelegte Tests",
+    "top_careers": "Meistempfohlene Karrieren",
+    "recommendations_count": "Anzahl",
+    "aptitude_scores": "Eignungspunktzahlen",
+    "date": "Datum"
+  },
+  "theme": {
+    "dark": "Dunkelmodus",
+    "light": "Hellmodus"
+  },
+  "common": {
+    "loading": "Laden...",
+    "back": "Zurück",
+    "next": "Weiter",
+    "previous": "Zurück",
+    "select": "Auswählen",
+    "yes": "Ja",
+    "no": "Nein",
+    "student": "Student",
+    "search": "Suchen",
+    "delete": "Löschen",
+    "actions": "Aktionen"
+  },
+  "error": {
+    "login_failed": "Anmeldung fehlgeschlagen. Bitte überprüfen Sie Ihre Zugangsdaten.",
+    "generic": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut."
+  }
+}
